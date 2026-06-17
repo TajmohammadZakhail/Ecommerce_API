@@ -1,0 +1,10 @@
+vendor/
+node_modules/
+storage/app/public/
+storage/logs/*.log
+.env
+.git/
+tests/
+docker-compose.yml
+.DS_Store
+.phpunit.result.cache
